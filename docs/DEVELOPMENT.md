@@ -72,7 +72,7 @@ No real payment provider or client-side real-payment success exists. Do not depl
 
 ## Architecture
 
-The supplied logo is bundled as `assets/images/logo.png` and appears in the login/header and Android/iOS/web icons. After replacing the image, run `scripts/apply-logo.ps1` and rebuild/restart Flutter to update all icons.
+The full-size logo is `assets/branding/logo.png`. It is the source for the Android/iOS/web icons and is not bundled with the app. The login screen and header use a 384 px copy, `assets/images/logo.png`, so the web app loads faster. To change the logo, replace both files, run `scripts/apply-logo.ps1`, and rebuild/restart Flutter.
 
 For the locally installed Android SDK and CampusHome virtual device, run `./scripts/run-android.ps1` to open the emulator and connect to the real Spark Firebase project. Accounts and application records are stored in `apartment-reservation-ap-d7a35`. For optional local testing, use `./scripts/run-android.ps1 -Mode demo`, keep Firebase emulators running in another terminal (`./scripts/start-emulators.ps1`), and run `./scripts/seed-demo.ps1` once. Demo payment confirmation requires the local backend.
 
