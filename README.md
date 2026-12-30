@@ -2,7 +2,7 @@
 
 A bilingual Arabic and English app that helps university students find and reserve housing, and helps owners manage their rooms. It is my graduation project, rebuilt with Flutter and Firebase.
 
-**[Open the live app](https://apartment-reservation-ap-d7a35.web.app/)**
+**[Open the live app](https://campus-home-yazan.vercel.app/)**
 
 <p align="center"><img src="docs/images/sign-in.png" width="320" alt="Campus Home sign-in screen with email, password and language switch" /></p>
 
